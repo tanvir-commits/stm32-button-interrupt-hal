@@ -1,0 +1,72 @@
+# STM32CubeIDE generated files
+Debug/
+.metadata/
+.settings/
+.project
+.cproject
+.settings/
+RemoteSystemsTempFiles/
+
+# Build artifacts
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.list
+*.map
+*.elf
+*.axf
+
+# Object files
+*.o
+*.obj
+
+# Preprocessor output
+*.i
+*.ii
+
+# Assembly listing
+*.s
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# STM32CubeMX generated files (keep .ioc)
+# *.ioc  # Keep .ioc file for project configuration
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# User-specific files
+*.launch
+
